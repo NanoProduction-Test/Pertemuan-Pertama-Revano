@@ -30,7 +30,7 @@ def dev():
             break
 
         else:
-            print("salah bos, jajal maneh")
+            print("salah lek, jajal maneh")
             continue
 
 
